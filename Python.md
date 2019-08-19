@@ -84,6 +84,7 @@ with open(r'C:\path\file.mrc', 'rb') as fh:
 ## WOD
 
 ```python
+from datetime import datetime
 with open(r'C:\path\file.txt', 'r') as myfile:
 	modstext=[]
 	newlist = [line.rstrip() for line in myfile.readlines()]
